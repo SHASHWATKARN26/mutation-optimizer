@@ -9,7 +9,7 @@ A small compiler that improves arithmetic programs by trying code mutations, che
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Source code] --> B[Parser]
     B --> C[Three-address code]
     C --> D[Try every mutation]
